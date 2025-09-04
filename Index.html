@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhumika's Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background-color: #fff8fc; /* soft pink base */
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem;
+      background: linear-gradient(120deg, #ffb6c1, #ff6f91);
+      color: #fff;
+      border-bottom: 5px solid #e75480; /* contrast border */
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    /* Pinterest-style grid */
+    .grid {
+      column-count: 3;
+      column-gap: 1rem;
+      padding: 2rem;
+    }
+
+    .card {
+      background: #fff;
+      margin: 0 0 1.5rem;
+      padding: 1rem;
+      border-radius: 18px;
+      display: inline-block;
+      width: 100%;
+      border: 3px solid #ff6f91; /* default girly border */
+      box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+      border-color: #e75480;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 12px;
+      margin-bottom: 0.8rem;
+      border: 2px solid #ff6f91;
+    }
+
+    .card h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.6rem;
+      color: #e75480;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #444;
+    }
+
+    /* Different border colors for variety */
+    .about { border-color: #ff6f91; }
+    .skills { border-color: #ffb347; }
+    .projects { border-color: #9d4edd; }
+    .education { border-color: #06d6a0; }
+    .interests { border-color: #ff9aa2; }
+    .achievements { border-color: #f4a261; }
+    .contact { border-color: #4dabf7; }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1rem;
+      margin-top: 2rem;
+      background: #ff6f91;
+      border-top: 5px solid #e75480;
+      color: #fff;
+      font-size: 0.95rem;
+      box-shadow: 0 -3px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .grid {
+        column-count: 2;
+      }
+    }
+    @media (max-width: 600px) {
+      .grid {
+        column-count: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bhumika's Portfolio</h1>
+    <p>B.Tech CSE | Amity University Haryana | Coding • Robotics • Fashion</p>
+  </header>
+
+  <section class="grid">
+    <div class="card about">
+      <img src="images/profile.jpg" alt="Bhumika Profile">
+      <h2>About Me</h2>
+      <p>Hello! I’m Bhumika, a Computer Science student passionate about coding and robotics. I also love fashion and creativity, blending tech with aesthetics for a unique outlook.</p>
+    </div>
+
+    <div class="card skills">
+      <img src="images/coding.jpg" alt="Coding Workspace">
+      <h2>Skills</h2>
+      <p>💻 Programming: C, C++, Python, Java <br>
+         🤖 Robotics: Arduino, IoT, Automation <br>
+         🎨 Fashion: Styling, Trend Analysis</p>
+    </div>
+
+    <div class="card projects">
+      <img src="images/robotics.jpg" alt="Robot Project">
+      <h2>Projects</h2>
+      <p>- Smart Home Automation <br>
+         - Line Following Robot <br>
+         - Fashion Trend Analysis <br>
+         - Portfolio Website</p>
+    </div>
+
+    <div class="card education">
+      <img src="images/education.jpg" alt="Books">
+      <h2>Education</h2>
+      <p>🎓 B.Tech in Computer Science Engineering <br>
+         Amity University, Haryana</p>
+    </div>
+
+    <div class="card interests">
+      <img src="images/fashion.jpg" alt="Fashion Board">
+      <h2>Interests</h2>
+      <p>- Coding & Problem Solving <br>
+         - Robotics & AI <br>
+         - Fashion & Styling <br>
+         - Literature & Creativity</p>
+    </div>
+
+    <div class="card achievements">
+      <img src="images/trophy.jpg" alt="Achievements">
+      <h2>Achievements</h2>
+      <p>🏆 Winner – Robotics Hackathon <br>
+         🎖️ Best Fashion Moodboard (College Fest) <br>
+         🏅 Academic Merit Scholarship</p>
+    </div>
+
+    <div class="card contact">
+      <img src="images/contact.jpg" alt="Contact Aesthetic">
+      <h2>Contact</h2>
+      <p>Email: bhumika@example.com <br>
+         Phone: +91 98765 43210 <br>
+         Location: Haryana, India</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Bhumika | Built with 💕 & Creativity
+  </footer>
+
+</body>
+</html>
